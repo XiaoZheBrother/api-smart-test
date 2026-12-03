@@ -20,7 +20,7 @@ export function render(cases, checklist) {
   const covered = new Set(),
     caseIds = new Set();
   const md = [
-    "# API cases",
+    "# 智能接口测试用例",
     "",
     "cURL uses POSIX quoting. Replace {{variables}} for shell replay; Postman resolves them from its environment.",
     "",
@@ -156,7 +156,7 @@ export function render(cases, checklist) {
     "cases.md": md.join("\n") + "\n",
     "cases.postman_collection.json": json({
       info: {
-        name: "API test cases",
+        name: "智能接口测试用例",
         schema:
           "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
       },

@@ -1,9 +1,9 @@
 ---
 name: api-test-workflow
-description: 在命令行用 GitHub 链接或本地 Git 仓库、分支和 Markdown 发起、确认或恢复一次接口变更测试。
+description: 在命令行用 GitHub 链接或本地 Git 仓库、分支和 Markdown 发起、确认或恢复一次智能接口测试。
 ---
 
-# 命令行接口测试
+# 智能接口测试命令行入口
 
 在支持 Agent Skills 的命令行中调用本入口，例如：
 

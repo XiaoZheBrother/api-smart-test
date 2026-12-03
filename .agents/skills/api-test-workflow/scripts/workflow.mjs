@@ -124,7 +124,7 @@ async function main() {
       status + ": " + result.results.filter((r) => r.status === status).length,
   );
   const lines = [
-    "# API test report",
+    "# 智能接口测试报告",
     "",
     "Case version: " + version,
     "",
